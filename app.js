@@ -86,17 +86,30 @@ const WEBS = [
         icono: "📍",
         url: "https://openguessr.com/"
     },
+
+   {
+        nombre: "Gratic Phone",
+        icono: "📞",
+        url: "https://garticphone.com/"
+    },
+
    
    {
         nombre: "Unblocked Games",
         icono: "🕹️",
-        url: "https://glacierarcade.win/apps"
+        url: "https://glacierarcade.win"
     },
 
    {
         nombre: "Chat",
         icono: "💬",
         url: "https://organizations.minnit.chat/974698439336412/Main"
+    },
+   
+   {
+        nombre: "Navegador",
+        icono: "🔎",
+        url: "https://www.croxeproxy.net/"
     }
 
 
