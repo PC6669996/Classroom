@@ -82,9 +82,9 @@ const WEBS = [
     },
    
    {
-        nombre: "Calcsolver 2",
-        icono: "🕹️",
-        url: "https://mathkit.online/"
+        nombre: "Open Guessr",
+        icono: "📍",
+        url: "https://openguessr.com/"
     },
    
    {
