@@ -58,8 +58,8 @@ const DEFAULT_APP_NAME = "Classroom";
 const WEBS = [
 
     {
-        nombre: "Caca de mierda de web de juegos",
-        icono: "🎮",
+        nombre: "Funny Games",
+        icono: "💩",
         url: "https://www.misjuegos.com/"
     },
 
