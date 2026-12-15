@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "mi-centro-v12";
+const CACHE_NAME = "mi-centro-v13";
 
 const FILES_TO_CACHE = [
     "./",
