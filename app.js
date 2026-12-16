@@ -101,30 +101,6 @@ const WEBS = [
     },
    
    {
-        nombre: "Crazy Games",
-        icono: "🕹️",
-        url: "https://www.crazygames.com/es"
-    },
-
-   {
-        nombre: "GeForce NOW",
-        icono: "🎮",
-        url: "https://play.geforcenow.com/mall/#/loginwall"
-    },
-
-   {
-        nombre: "Poki",
-        icono: "🎮",
-        url: "https://poki.com/es#utm_source=redirect-en-es"
-    },
-
-   {
-        nombre: "Playhop",
-        icono: "🕹️",
-        url: "https://playhop.com/es"
-    },
-   
-   {
         nombre: "Chat",
         icono: "💬",
         url: "https://organizations.minnit.chat/974698439336412/Main"
